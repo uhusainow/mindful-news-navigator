@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/icons.tsx","./src/data.ts","./src/lib.ts","./src/main.tsx","./src/ui.tsx","./src/screens/articledetail.tsx","./src/screens/chatscreen.tsx","./src/screens/feed.tsx","./src/screens/filterpanel.tsx","./src/screens/player.tsx","./src/screens/welcome.tsx","./src/screens/wizard.tsx"],"errors":true,"version":"5.9.3"}
